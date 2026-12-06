@@ -6,24 +6,24 @@ Full-Stack Web & Mobile developer
 
 I am a Software Engineer with years of experience in web and mobile development. I build applications with a focus on good UI/UX, ensuring they are accessible, modern, and high-performance.
 
-- 🔭 I’m currently working on NextJS, React Native
-- 🌱 I’m currently learning AI RAG App
-- 👯 I’m looking to collaborate on web and mobile developement
+- 🔭 I’m currently building web and mobile apps with Next.js and React Native
+- 🌱 I’m currently learning to build AI-powered apps (LLMs, RAG, agents)
+- 👯 I’m looking to collaborate on web and mobile development
 - 💬 Ask me about code
 
 
 ![](https://komarev.com/ghpvc/?username=korbonya&color=green)
 
-![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=korbonya&theme=nord_dark	) 
+![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=korbonya&theme=nord_dark) 
 
 ### Badges
 
 <b>My GitHub Stats</b>
 
 <p align="center">
-<a href="http://www.github.com/korbonya"><img height=200 src="https://github-readme-streak-stats.herokuapp.com/?user=korbonya&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+<a href="http://www.github.com/korbonya"><img height=200 src="https://streak-stats.demolab.com/?user=korbonya&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
 
-<a href="https://github.com/korbonya" align="left"><img height=200 src="https://github-readme-stats-seven-roan-78.vercel.app/api/top-langs/?username=korbonya&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages&size_weight=0.5&count_weight=0.5&layout=compact&card_width=320" alt="Top Languages" /></a>
+<a href="https://github.com/korbonya" align="left"><img height=200 src="https://github-readme-stats-seven-roan-78.vercel.app/api/top-langs/?username=korbonya&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20Languages&size_weight=0.5&count_weight=0.5&layout=compact&card_width=320" alt="Top Languages" /></a>
  <a href="http://www.github.com/korbonya"><img src="https://github-readme-stats-seven-roan-78.vercel.app/api?username=korbonya&show_icons=true&include_all_commits=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="korbonya's GitHub stats" /></a>
  
 </p>
