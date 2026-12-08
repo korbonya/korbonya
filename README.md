@@ -1,50 +1,58 @@
 <h1 align="center">Salut, moi c'est Alpha Baldé 👋</h1>
-<p align="center"><b>Développeur full-stack web &amp; mobile à Conakry · fondateur de Korbon Labs</b></p>
+<p align="center"><b>Développeur full-stack web &amp; mobile · Conakry, Guinée · fondateur de Korbon Labs</b></p>
 
-Je conçois et je mets en production des applications métier pour des entreprises en Guinée et en Afrique de l'Ouest : points de vente, ERP, outils de terrain, sites et produits numériques. Je tiens à des interfaces simples, accessibles, qui marchent même avec une connexion instable.
+<p align="center">
+<a href="https://www.linkedin.com/in/korbonya"><img src="https://img.shields.io/badge/LinkedIn-korbonya-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://x.com/mabkorbonya"><img src="https://img.shields.io/badge/X-@mabkorbonya-000000?logo=x&logoColor=white" alt="X" /></a>
+<img src="https://komarev.com/ghpvc/?username=korbonya&color=0891b2&style=flat&label=Visites" alt="Visites du profil" />
+</p>
 
-### 🔭 En ce moment
+## À propos
 
-- 💳 **Plateformes de paiement et de points de vente** : comptes, soldes en GNF, rôles, arrêtés quotidiens (Next.js, PostgreSQL)
-- 📴 **Applications offline-first** : caisse et stock pour petites boutiques, apprentissage de l'arabe (Flutter, PWA)
-- 🏗️ **ERP métier** : BTP, garages, pharmacies, gestion commerciale
-- 🗺️ **Cartographie et supervision** : feux de carrefour, protocole NTCIP, atlas de la Guinée
-- 🤖 **IA appliquée** : assistants, chat sur documents, parcours de formation en français
-- 🚀 **Mise en production** : Docker, VPS, Dokploy, migrations PostgreSQL vérifiées, CI/CD
+Je conçois, développe et mets en production des applications web et mobiles pour des entreprises, de la maquette jusqu'au serveur. J'aime les interfaces simples et accessibles, les applications qui continuent de fonctionner avec une connexion instable, et les mises en production fiables et vérifiées.
 
-### 🧪 Korbon Labs
+## 🎯 Objectif
 
-Des produits que je conçois, développe et publie sous Korbon Labs.
+Construire des outils numériques robustes, pensés pour les réalités africaines (hors ligne, mobile d'abord, multi-devises), et partager davantage de ce travail en open source via **Korbon Labs**.
 
-| Projet | Ce que c'est | Liens |
+## 🔭 Ce que je fais en ce moment
+
+- ⚛️ Applications web en **TypeScript, Next.js et React**, avec **PostgreSQL**
+- 📱 Applications mobiles **Flutter** et **React Native**, souvent **offline-first**
+- 🐳 Déploiement auto-hébergé : **Docker**, VPS Linux, CI/CD, migrations de base de données sécurisées
+- 🤖 Intégration de l'**IA** (LLM, RAG, agents) dans des applications métier
+- 👯 Ouvert aux collaborations web et mobile · 💬 Pose-moi tes questions sur le code
+
+## 🛠️ Stack actuelle
+
+**Langages** <br/>
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" title="TypeScript" />&nbsp;<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" title="JavaScript" />&nbsp;<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dart-colored.svg" width="36" height="36" alt="Dart" title="Dart" />&nbsp;<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="36" height="36" alt="Python" title="Python" />&nbsp;
+
+**Front-end & mobile** <br/>
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" title="React" />&nbsp;<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg" width="36" height="36" alt="Next.js" title="Next.js" />&nbsp;<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flutter-colored.svg" width="36" height="36" alt="Flutter" title="Flutter" />&nbsp;<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;
+
+**Back-end & données** <br/>
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="Node.js" title="Node.js" />&nbsp;<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL" />&nbsp;<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/supabase-colored.svg" width="36" height="36" alt="Supabase" title="Supabase" />&nbsp;
+
+**DevOps & outils** <br/>
+<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" title="Docker" />&nbsp;<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="36" height="36" alt="Linux" title="Linux" />&nbsp;<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" title="Git" />&nbsp;<img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" title="Figma" />&nbsp;
+
+## 📂 Projets open source
+
+| Projet | Description | Liens |
 | --- | --- | --- |
-| **Mon Comptoir** | Ventes, stock et crédits pour petites boutiques, hors ligne | [Démo](https://mon-comptoir-recette.vercel.app) |
-| **Guide NTCIP** | Guide interactif en français avec simulateur de carrefour | [Démo](https://ntcip.vercel.app) |
-| **Atelier IA 30 jours** | Parcours pratique pour construire et évaluer des applications IA | [Site](https://atelier-ia-30-jours.vercel.app) |
-| **Délivrer** | Application de livraison pour Android | [APK de test](https://github.com/korbonya/delivrer-mobile-releases) |
-| **GUICANFLY** | Applications Android officielles | [Versions](https://github.com/korbonya/guicanfly-mobile-releases) |
-| **Gare Routière** | Application desktop pour la gestion des gares routières | [Versions](https://github.com/korbonya/gare-releases) |
-| **GesPharma** | Gestion de pharmacie (web) | [Démo](https://gespharma.vercel.app) · [Code](https://github.com/korbonya/gespharma) |
+| **GesPharma** | Gestion de pharmacie (stock, ventes) | [Démo](https://gespharma.vercel.app) · [Code](https://github.com/korbonya/gespharma) |
+| **GesCom** | Gestion commerciale, projet du bootcamp full-stack ODC | [Démo](https://gescom.vercel.app) · [Code](https://github.com/korbonya/gescom-ODC) |
 
-### 🛠️ Stack
-
-<p align="left">
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="40" height="40" alt="TypeScript" title="TypeScript" /></a>&nbsp;<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="40" height="40" alt="JavaScript" title="JavaScript" /></a>&nbsp;<a href="https://react.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="40" height="40" alt="React" title="React" /></a>&nbsp;<a href="https://nextjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg" width="40" height="40" alt="Next.js" title="Next.js" /></a>&nbsp;<a href="https://flutter.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/flutter-colored.svg" width="40" height="40" alt="Flutter" title="Flutter" /></a>&nbsp;<a href="https://dart.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dart-colored.svg" width="40" height="40" alt="Dart" title="Dart" /></a>&nbsp;<a href="https://nodejs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="40" height="40" alt="Node.js" title="Node.js" /></a>&nbsp;<a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="40" height="40" alt="PostgreSQL" title="PostgreSQL" /></a>&nbsp;<a href="https://supabase.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/supabase-colored.svg" width="40" height="40" alt="Supabase" title="Supabase" /></a>&nbsp;<a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="40" height="40" alt="Tailwind CSS" title="Tailwind CSS" /></a>&nbsp;<a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="40" height="40" alt="Docker" title="Docker" /></a>&nbsp;<a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" width="40" height="40" alt="Python" title="Python" /></a>&nbsp;<a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" width="40" height="40" alt="Linux" title="Linux" /></a>&nbsp;<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="40" height="40" alt="Git" title="Git" /></a>&nbsp;<a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="40" height="40" alt="Figma" title="Figma" /></a>&nbsp;
-</p>
-
-### 📊 Statistiques GitHub
+## 📊 Statistiques GitHub
 
 <p align="center">
-<img height="170" src="https://github-readme-stats-seven-roan-78.vercel.app/api?username=korbonya&show_icons=true&include_all_commits=true&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" alt="Statistiques GitHub de korbonya" />
-<img height="170" src="https://github-readme-stats-seven-roan-78.vercel.app/api/top-langs/?username=korbonya&langs_count=8&layout=compact&card_width=320&size_weight=0.5&count_weight=0.5&custom_title=Langages%20principaux&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" alt="Langages principaux" />
+<img height="165" src="https://github-readme-stats-seven-roan-78.vercel.app/api?username=korbonya&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&locale=fr&title_color=0891b2&text_color=e6edf3&icon_color=0891b2&bg_color=0d1117&hide_border=true" alt="Statistiques GitHub" />
+<img height="165" src="https://github-readme-stats-seven-roan-78.vercel.app/api/top-langs/?username=korbonya&layout=compact&langs_count=8&card_width=320&size_weight=0.5&count_weight=0.5&locale=fr&custom_title=Langages%20principaux&title_color=0891b2&text_color=e6edf3&icon_color=0891b2&bg_color=0d1117&hide_border=true" alt="Langages principaux" />
 </p>
 <p align="center">
-<img height="170" src="https://streak-stats.demolab.com/?user=korbonya&locale=fr&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" alt="Série de contributions" />
+<img height="165" src="https://streak-stats.demolab.com/?user=korbonya&locale=fr&background=0d1117&stroke=30363d&ring=0891b2&fire=0891b2&currStreakNum=e6edf3&currStreakLabel=0891b2&sideNums=e6edf3&sideLabels=e6edf3&dates=8b949e&hide_border=true" alt="Série de contributions" />
 </p>
-
-### 📫 Me contacter
-
-<p align="left">
-<a href="https://www.linkedin.com/in/korbonya" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/LinkedIn-korbonya-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://x.com/mabkorbonya" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/X-@mabkorbonya-000000?logo=x&logoColor=white" alt="X" /></a>
+<p align="center">
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=korbonya&bg_color=0d1117&color=e6edf3&line=0891b2&point=e6edf3&area=true&area_color=0891b2&hide_border=true&custom_title=Activit%C3%A9%20des%2030%20derniers%20jours" alt="Graphe d'activité" />
 </p>
