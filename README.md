@@ -47,12 +47,5 @@ Construire des outils numériques robustes, pensés pour les réalités africain
 ## 📊 Statistiques GitHub
 
 <p align="center">
-<img height="165" src="https://github-readme-stats-seven-roan-78.vercel.app/api?username=korbonya&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&locale=fr&title_color=0891b2&text_color=e6edf3&icon_color=0891b2&bg_color=0d1117&hide_border=true" alt="Statistiques GitHub" />
-<img height="165" src="https://github-readme-stats-seven-roan-78.vercel.app/api/top-langs/?username=korbonya&layout=compact&langs_count=8&card_width=320&size_weight=0.5&count_weight=0.5&locale=fr&custom_title=Langages%20principaux&title_color=0891b2&text_color=e6edf3&icon_color=0891b2&bg_color=0d1117&hide_border=true" alt="Langages principaux" />
-</p>
-<p align="center">
 <img height="165" src="https://streak-stats.demolab.com/?user=korbonya&locale=fr&background=0d1117&stroke=30363d&ring=0891b2&fire=0891b2&currStreakNum=e6edf3&currStreakLabel=0891b2&sideNums=e6edf3&sideLabels=e6edf3&dates=8b949e&hide_border=true" alt="Série de contributions" />
-</p>
-<p align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=korbonya&bg_color=0d1117&color=e6edf3&line=0891b2&point=e6edf3&area=true&area_color=0891b2&hide_border=true&custom_title=Activit%C3%A9%20des%2030%20derniers%20jours" alt="Graphe d'activité" />
 </p>
